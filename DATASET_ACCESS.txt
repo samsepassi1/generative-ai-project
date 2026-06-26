@@ -1,0 +1,9 @@
+Fashion-MNIST Dataset Access
+============================
+Source: Zalando Research — https://github.com/zalandoresearch/fashion-mnist
+
+Downloads automatically on first notebook run:
+    torchvision.datasets.FashionMNIST(root='data', download=True, ...)
+
+Size: 70,000 images (60,000 train / 10,000 test), 28x28 grayscale, 10 classes.
+License: MIT
